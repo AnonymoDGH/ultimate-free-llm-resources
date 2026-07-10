@@ -1,0 +1,24 @@
+name,type,url,card_required,rpm,rpd,notes,updated
+OpenRouter,forever-free,https://openrouter.ai,no,20,50,"1000 RPD after $10 lifetime top-up; :free models rotate",2026-07-10
+Google AI Studio,forever-free,https://aistudio.google.com,no,15,1500,"Flash/Flash-Lite; data training outside EU/UK; verify per project",2026-07-10
+Groq,forever-free,https://console.groq.com,no,30,1000,"Per-model limits; 8B has 14400 RPD; ultra-low latency LPU",2026-07-10
+Cerebras,forever-free,https://cloud.cerebras.ai,no,30,,~1M tokens/day; model catalog volatile,2026-07-10
+GitHub Models,forever-free,https://github.com/marketplace/models,no,15,100,"50-150 RPD; experimentation only",2026-07-10
+Mistral Experiment,forever-free,https://console.mistral.ai,no,,,~1B tokens/month; phone + training opt-in,2026-07-10
+Hugging Face Inference Providers,forever-free,https://huggingface.co/docs/inference-providers,no,,,~$0.10/month free credits,2026-07-10
+NVIDIA NIM,forever-free,https://build.nvidia.com,no,40,,Free prototyping credits,2026-07-10
+Cloudflare Workers AI,forever-free,https://developers.cloudflare.com/workers-ai,no,,,10000 neurons/day,2026-07-10
+Cohere,trial,https://dashboard.cohere.com,no,20,33,~1000 calls/month non-commercial trial,2026-07-10
+SambaNova Cloud,forever+trial,https://cloud.sambanova.ai,no,30,,$5 signup credits + free tier,2026-07-10
+DeepSeek,grant+paid,https://platform.deepseek.com,varies,,,Welcome grant then very cheap payg,2026-07-10
+xAI Grok,trial,https://console.x.ai,no,,,~$25 signup credits (programs vary),2026-07-10
+Fireworks,trial,https://fireworks.ai,no,,,~$1 signup credits,2026-07-10
+Hyperbolic,trial,https://hyperbolic.xyz,no,,,~$1-5 credits; cheap GPUs,2026-07-10
+Modal,trial,https://modal.com,no,,,~$30/mo GPU compute credits,2026-07-10
+Baseten,trial,https://baseten.co,no,,,~$30 credits,2026-07-10
+AI21,trial,https://www.ai21.com,no,,,~$10 / 3 months,2026-07-10
+Nebius,trial,https://nebius.com,no,,,Small signup credit; H100/A100,2026-07-10
+Novita,trial,https://novita.ai,no,,,~$0.50 for 1 year,2026-07-10
+Scaleway,trial,https://www.scaleway.com,no,,,~1M tokens; EU residency,2026-07-10
+Together AI,paid,https://together.ai,yes,,,No reliable universal free signup credit as of 2026,2026-07-10
+Ollama,local,https://ollama.com,no,,,Unlimited on your hardware,2026-07-10
